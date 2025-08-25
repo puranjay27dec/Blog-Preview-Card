@@ -1,0 +1,68 @@
+body{
+    background-color: rgba(255, 255, 0, 0.831);
+    font-family: "Open Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.outer-div{
+    height: 400px;
+    background-color: white;
+    width: 300px;
+    border-radius: 15px;
+    border: 1.5px solid black;
+    margin: 0px auto;
+    padding: 0;
+    position: relative;
+    top: 120px;
+    bottom: 50px;
+    right: 20px;
+    box-shadow: 12px 12px 7px black;
+}
+.main-photo{
+    height: 180px;
+    width: 260px;
+    position: relative;
+    bottom: 15px;
+    border-radius: 22px;
+    
+}
+.id{
+    height: 30px;
+    padding-right: 4px;
+}
+.profile{
+    display: flex;
+    align-items: center;
+}
+button{
+    background-color: rgba(255, 242, 0, 0.904);
+    border: none;
+    border-radius: 3px;
+    font-weight: 600;
+    padding: 6px;
+    position: relative;
+    bottom: 12px;
+}
+.container{
+    margin: 20px;
+}
+.date{
+    font-size: 0.6rem;
+    position: relative;
+    bottom: 0.6rem;
+}
+.heading{
+    position: relative;
+    bottom: 0.7rem;
+}
+.main{
+    font-size: 0.7rem;
+    opacity: 0.7;
+    position: relative;
+    bottom: 1rem;
+}
+.profile{
+    position: relative;
+    bottom: 2rem;
+}
+
